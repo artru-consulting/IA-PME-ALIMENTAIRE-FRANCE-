@@ -16,7 +16,9 @@ Ce qui change par rapport à la V1, textes, prix et engagements identiques sauf 
 - Méthode en frise 1-2-3 animée au défilement.
 - Nouvelle section sombre « Les règles sont posées avant les essais » : quatre cartes reprises de la méthode et de la FAQ, sans nouvel engagement.
 - Équipe : trois repères en cartes. Témoignages avec photos de Laurent Lelimouzin et Richard Lerosey (`assets/temoins/`).
-- Témoignage de Stéphanie Lachgar (Hudson Development) préparé mais masqué (`hidden`) dans l'attente de sa phrase sur la formation IA.
+- Témoignage de Stéphanie Lachgar (Hudson Development) ajouté : trois témoignages avec photo, sans lien externe.
+- Carte « Dossier acheteur » placée sous la photo, sans chevauchement.
+- Bloc « Des experts choisis pour votre projet » enrichi : trois profils d'experts indépendants basés à Lyon, sans nom ni photo (ingénieur IA, automatisation n8n, IA commerciale), note 5/5 sur Malt, et quatre garanties : un seul interlocuteur, confidentialité, sécurité vérifiée, données en Europe.
 - Tarifs en trois cartes côte à côte, l'assistant installé mis en avant.
 - FAQ en cartes, appel final sur fond orange, barre « Échange de 30 min offert » sur mobile.
 - Animations désactivées si l'utilisateur a choisi de réduire les animations. Aucune bibliothèque externe, toujours une seule page HTML.

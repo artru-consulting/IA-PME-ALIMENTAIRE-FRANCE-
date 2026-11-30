@@ -73,8 +73,9 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 .hero-note{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.9375rem;margin:24px 0 0;max-width:48ch}
 .hero-note .icon{width:20px;height:20px;color:var(--orange);margin-top:2px}
 .hero-visual{position:relative;margin:0}
-.hero-photo{width:100%;aspect-ratio:1080/760;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
-.dossier{position:absolute;left:-44px;bottom:-34px;width:min(360px,78%);background:#fff;border-radius:var(--radius);box-shadow:0 2px 4px rgba(23,35,33,.06),0 24px 48px -16px rgba(23,35,33,.35);padding:20px 22px 18px;font-size:.95rem}
+.hero-photo{width:100%;aspect-ratio:1080/600;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.dossier{position:relative;margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 18px 40px -22px rgba(23,35,33,.35);padding:18px 22px 16px;font-size:.95rem}
+.dossier ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
 .dossier-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .dossier-title{display:flex;align-items:center;gap:10px;font-weight:700}
 .dossier-title .icon{width:22px;height:22px;color:var(--orange)}
@@ -213,28 +214,39 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 .statement{font-size:1.3rem;line-height:1.4;color:var(--ink)!important;border-left:3px solid var(--orange);padding-left:20px;margin-top:28px}
 .testimonials{margin-top:72px}
 .testimonials h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:28px}
-.testimonials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.testimonial-card{position:relative;display:flex;flex-direction:column;margin:0;padding:34px 32px 30px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:box-shadow .3s,transform .3s var(--ease)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.testimonial-card{position:relative;display:flex;flex-direction:column;margin:0;padding:30px 26px 26px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:box-shadow .3s,transform .3s var(--ease)}
 .testimonial-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
 .testimonial-card::before{content:'“';position:absolute;top:6px;right:26px;font-size:6rem;line-height:1;color:var(--pale);font-family:Georgia,serif}
 .testimonial-stars{display:flex;gap:3px;color:#f2a900}
 .testimonial-stars svg{width:20px;height:20px;fill:currentColor}
-.testimonial-card blockquote{position:relative;flex:1;margin:20px 0 28px;font-size:clamp(1.1rem,1.4vw,1.25rem);line-height:1.55}
+.testimonial-card blockquote{position:relative;flex:1;margin:20px 0 26px;font-size:1.08rem;line-height:1.55}
 .testimonial-card blockquote p{margin:0}
 .testimonial-card figcaption{display:flex;align-items:center;gap:16px}
 .testimonial-card figcaption img{width:60px;height:60px;border-radius:50%;object-fit:cover;flex:none}
 .testimonial-card figcaption span{display:flex;flex-direction:column;font-size:.98rem;line-height:1.35;color:var(--muted)}
 .testimonial-card figcaption strong{font-size:1.1rem;color:var(--ink)}
 .testimonial-company{color:var(--orange)!important;font-weight:700}
-.testimonial-source{margin:18px 0 0;font-size:.95rem;color:var(--muted)}
-.experts{margin-top:72px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start;padding-top:48px;border-top:1px solid var(--line)}
-.experts h3{font-size:clamp(1.5rem,2.3vw,1.95rem);margin-bottom:14px}
-.experts>div>p{color:var(--muted);font-size:1.05rem;margin:0}
-.expert-list{display:grid;gap:14px;margin:0}
-.expert-list>div{display:flex;gap:16px;padding:20px;border:1px solid var(--line);border-radius:12px}
-.expert-list .icon{color:var(--orange);margin-top:2px}
-.expert-list dt{font-weight:700;font-size:1.1rem;margin-bottom:4px}
-.expert-list dd{margin:0;color:var(--muted);font-size:1rem}
+.experts{margin-top:80px;padding-top:56px;border-top:1px solid var(--line)}
+.experts-head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:48px;align-items:end;margin-bottom:32px}
+.experts h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:14px}
+.experts-head p{color:var(--muted);font-size:1.08rem;margin:0}
+.experts-proof{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border-radius:12px;background:var(--mist)}
+.experts-proof strong{color:var(--ink)}
+.experts-stars{display:flex;gap:3px;color:#f2a900}.experts-stars svg{width:18px;height:18px;fill:currentColor}
+.expert-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.expert-card{display:flex;flex-direction:column;padding:26px 24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:transform .3s var(--ease),box-shadow .3s}
+.expert-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.expert-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--ink);color:#fff;margin-bottom:18px}
+.expert-card h4{font-size:1.2rem;letter-spacing:-.01em;margin-bottom:8px}
+.expert-card>p{font-size:1rem;color:var(--muted);margin:0 0 18px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-size:.85rem;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--pale);color:var(--orange-hover)}
+.assurances{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;margin:28px 0 0;padding:26px 0 0;border-top:1px dashed var(--line)}
+.assurances li{display:flex;gap:12px;align-items:flex-start}
+.assurances .icon{color:var(--orange);margin-top:2px}
+.assurances strong{display:block;font-size:1.02rem;margin-bottom:4px}
+.assurances span{display:block;font-size:.95rem;line-height:1.45;color:var(--muted)}
 
 /* Tarifs */
 .pricing{background:var(--mist)}
@@ -332,9 +344,10 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 /* Adaptations écran */
 @media(max-width:1100px){
  .wrap{width:calc(100% - 64px)}
- .hero-grid,.questions-head,.method-head,.rules-head,.price-head,.human-grid,.faq-grid,.contact-grid,.claudifier,.experts{gap:44px}
+ .hero-grid,.questions-head,.method-head,.rules-head,.price-head,.human-grid,.faq-grid,.contact-grid,.claudifier{gap:44px}
+ .testimonials-grid{grid-template-columns:1fr 1fr}
+ .assurances{grid-template-columns:1fr 1fr}
  .rule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .dossier{left:-20px}
  .clients-inner{grid-template-columns:1fr;gap:20px}
  .logo-row{justify-content:flex-start}
 }
@@ -343,9 +356,9 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  .section{padding-block:80px}
  .hero-grid{grid-template-columns:1fr;gap:64px}
  .hero::before{width:100%;height:60%;top:auto;bottom:0}
- .dossier{left:16px;bottom:-30px}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
- .questions-head,.method-head,.rules-head,.price-head,.faq-grid,.claudifier,.experts{grid-template-columns:1fr;gap:20px}
+ .questions-head,.method-head,.rules-head,.price-head,.faq-grid,.claudifier,.experts-head{grid-template-columns:1fr;gap:20px}
+ .expert-cards{grid-template-columns:1fr}
  .q-cards{grid-template-columns:1fr}
  .usages-top{display:block}.usages-top p{margin-top:16px}
  .tab-panel{grid-template-columns:1fr;gap:32px}
@@ -377,7 +390,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  h1{font-size:clamp(2.2rem,9.5vw,3rem)}
  .hero-lead{font-size:1.1rem}
  .hero-actions .button{width:100%}
- .dossier{position:relative;left:auto;bottom:auto;width:auto;margin:-48px 14px 0}
+ .dossier ul{grid-template-columns:1fr}.dossier{padding:16px 18px 14px}
  .proof{padding:44px 0}
  .stat-label{font-size:.92rem}
  .logo-row{gap:22px 30px}
@@ -390,6 +403,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  .facts{grid-template-columns:1fr}
  .human-visual{grid-template-columns:100px 1fr}
  .testimonials-grid{grid-template-columns:1fr}
+ .assurances{grid-template-columns:1fr}
  .testimonial-card{padding:26px 22px}
  .price-foot{grid-template-columns:1fr;gap:14px}
  .contact{padding-block:64px 110px}
@@ -609,30 +623,38 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
     <div class="testimonials-grid" role="group" aria-label="Témoignages clients">
      <figure class="testimonial-card reveal">
       <div class="testimonial-stars" role="img" aria-label="5 étoiles"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div>
-      <blockquote cite="https://artruconsulting.com/"><p>« Pierre nous a accompagnés avec brio dans l'adoption de l'IA. Le Codir s'est approprié la démarche, et nous la déployons désormais à tous les niveaux de l'entreprise. »</p></blockquote>
-      <figcaption><img src="assets/temoins/laurent-lelimouzin.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span><strong>Laurent Lelimouzin</strong>Cofondateur<span class="testimonial-company">Benoit Ciné Distribution &amp; SuperGroup</span></span></figcaption>
+      <blockquote><p>« Pierre nous a accompagnés avec brio dans l'adoption de l'IA. Le Codir s'est approprié la démarche, et nous la déployons désormais à tous les niveaux de l'entreprise. »</p></blockquote>
+      <figcaption><img src="assets/temoins/laurent-lelimouzin.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span><strong>Laurent Lelimouzin</strong>Cofondateur<span class="testimonial-company">Benoit Ciné Distribution &amp; SuperGroup</span></span></figcaption>
      </figure>
      <figure class="testimonial-card reveal" style="--d:.1s">
       <div class="testimonial-stars" role="img" aria-label="5 étoiles"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div>
       <blockquote><p>« L’intervention de Pierre auprès de notre CODIR nous a permis de mieux comprendre les enjeux de l’IA et d’identifier des applications concrètes pour notre entreprise. Une approche pragmatique et adaptée à nos besoins. »</p></blockquote>
       <figcaption><img src="assets/temoins/richard-lerosey.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span><strong>Richard Lerosey</strong>Directeur général<span class="testimonial-company">Héritage</span></span></figcaption>
      </figure>
-     <!-- Témoignage de Stéphanie Lachgar : en attente de sa phrase sur la formation IA. Retirer l’attribut hidden une fois la citation validée. -->
-     <figure class="testimonial-card reveal" hidden>
+     <figure class="testimonial-card reveal" style="--d:.2s">
       <div class="testimonial-stars" role="img" aria-label="5 étoiles"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div>
-      <blockquote><p>« CITATION À VENIR »</p></blockquote>
-      <figcaption><img src="assets/temoins/stephanie-lachgar.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span><strong>Stéphanie Lachgar</strong>Directrice générale<span class="testimonial-company">Hudson Development</span></span></figcaption>
+      <blockquote><p>« Pierre nous a aidés à comprendre ce que l’IA peut apporter à notre travail. Son intervention nous a permis de repérer des usages concrets pour nos équipes et de savoir par où commencer. »</p></blockquote>
+      <figcaption><img src="assets/temoins/stephanie-lachgar.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span><strong>Stéphanie Lachgar</strong>Directrice générale<span class="testimonial-company">Hudson Development</span></span></figcaption>
      </figure>
     </div>
-    <p class="testimonial-source"><a href="https://artruconsulting.com/">Lire le témoignage de Laurent sur Artru Consulting</a></p>
    </div>
 
-   <div class="experts">
-    <div><h3>Des experts choisis pour votre projet.</h3><p>Je travaille avec des experts indépendants en IA et en automatisation. Chacun intervient selon le besoin, sous ma responsabilité. Vous gardez un seul interlocuteur.</p></div>
-    <dl class="expert-list">
-     <div class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><div><dt>Automatisation</dt><dd>Relier vos outils et automatiser les tâches qui se répètent : collecte d'informations, suivi commercial, mise à jour du CRM.</dd></div></div>
-     <div class="reveal" style="--d:.1s"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><div><dt>Développement IA</dt><dd>Construire des assistants qui cherchent dans vos documents et se connectent à vos logiciels, quand le projet le demande.</dd></div></div>
-    </dl>
+   <div class="experts" id="experts">
+    <div class="experts-head">
+     <div><h3>Des experts choisis pour votre projet.</h3><p>Je travaille avec des experts indépendants en IA et en automatisation, basés à Lyon. Je les ai sélectionnés, rencontrés et validés un par un. Chacun intervient selon le besoin, sous ma responsabilité.</p></div>
+     <p class="experts-proof"><span class="experts-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span><strong>Notés 5/5</strong> par leurs clients sur Malt</span></p>
+    </div>
+    <ul class="expert-cards" role="list">
+     <li class="expert-card reveal"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg></span><h4>Ingénieur IA</h4><p>Construit des assistants qui cherchent dans vos documents et se connectent à vos logiciels.</p><ul class="chips" role="list"><li>Agents IA</li><li>Recherche dans vos documents</li><li>Connexion à vos logiciels</li></ul></li>
+     <li class="expert-card reveal" style="--d:.1s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></span><h4>Expert en automatisation</h4><p>Relie vos outils entre eux pour que l’information circule sans ressaisie.</p><ul class="chips" role="list"><li>n8n</li><li>Agents IA</li><li>Bases de données</li></ul></li>
+     <li class="expert-card reveal" style="--d:.2s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span><h4>Expert IA commerciale</h4><p>Automatise le suivi commercial : relances, mise à jour du CRM, réponses aux demandes simples.</p><ul class="chips" role="list"><li>Automatisation</li><li>Assistant conversationnel</li><li>Suivi des ventes</li></ul></li>
+    </ul>
+    <ul class="assurances" role="list">
+     <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg><div><strong>Un seul interlocuteur</strong><span>Vous traitez avec moi, du devis au bilan. Je réponds du travail de chacun.</span></div></li>
+     <li class="reveal" style="--d:.08s"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg><div><strong>Confidentialité</strong><span>Les experts n’ont accès qu’à ce que le projet demande, avec vos règles. Vous pouvez retirer ces accès à tout moment.</span></div></li>
+     <li class="reveal" style="--d:.16s"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><strong>Sécurité vérifiée</strong><span>Avant la mise en service : qui accède à quoi, où vont les données, ce qui est conservé.</span></div></li>
+     <li class="reveal" style="--d:.24s"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg><div><strong>Vos données en Europe</strong><span>Quand vos données l’exigent, nous proposons des solutions hébergées en France ou en Europe, chiffrées au devis.</span></div></li>
+    </ul>
    </div>
   </div>
  </section>
