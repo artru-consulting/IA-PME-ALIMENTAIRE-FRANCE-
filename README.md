@@ -4,11 +4,12 @@ L'IA au service des PME françaises.
 
 ## Branche v2 : proposition de refonte (30 novembre 2026)
 
-Branche de travail, non publiée : GitHub Pages sert toujours `main`. La V1 en ligne n'est pas modifiée.
+Publiée sur `main` le 30 novembre 2026 après validation de Pierre.
 
 Ce qui change par rapport à la V1, textes, prix et engagements identiques sauf mention :
 
-- Titre d'accueil centré sur la négociation : « Votre dossier de négociation, prêt avant le rendez-vous acheteur. » Les 20 ans au service de la grande distribution passent dans le premier paragraphe.
+- Sur-titre repris des mots de la FEEF : « PME et ETI fournisseurs de la distribution · alimentaire et non alimentaire ».
+- Titre d'accueil : « L'IA au service des PME qui fournissent la grande distribution. » Puis : 20 ans d'expérience au service des marques et de la grande distribution.
 - Carte « Dossier acheteur » animée sur la photo du haut de page (exemple, sources contrôlées, vous gardez la décision).
 - Bandeau de repères sur fond sombre : 20 ans, 2 jours, 30 jours de suivi, prix écrit.
 - Bandeau de logos clients en noir : Héritage, SuperGroup, Tempeos, Hudson Development, Tennis Club de Lyon (accords donnés par Pierre). Fichiers dans `assets/logos/`, récupérés sur les sites officiels puis passés en noir.
@@ -18,12 +19,11 @@ Ce qui change par rapport à la V1, textes, prix et engagements identiques sauf 
 - Équipe : trois repères en cartes. Témoignages avec photos de Laurent Lelimouzin et Richard Lerosey (`assets/temoins/`).
 - Témoignage de Stéphanie Lachgar (Hudson Development) ajouté : trois témoignages avec photo, sans lien externe.
 - Carte « Dossier acheteur » placée sous la photo, sans chevauchement.
-- Bloc « Des experts choisis pour votre projet » enrichi : trois profils d'experts indépendants basés à Lyon, sans nom ni photo (ingénieur IA, automatisation n8n, IA commerciale), note 5/5 sur Malt, et quatre garanties : un seul interlocuteur, confidentialité, sécurité vérifiée, données en Europe.
+- Bloc « Des experts choisis pour votre projet » enrichi : trois profils d'experts indépendants basés à Lyon, sans nom ni photo (ingénieur IA, automatisation n8n, IA commerciale), note 5/5 sur Malt, et quatre garanties : un seul interlocuteur, confidentialité, sécurité vérifiée, hébergement en France (les modèles d'IA restent américains, c'est dit clairement).
 - Tarifs en trois cartes côte à côte, l'assistant installé mis en avant.
 - FAQ en cartes, appel final sur fond orange, barre « Échange de 30 min offert » sur mobile.
 - Animations désactivées si l'utilisateur a choisi de réduire les animations. Aucune bibliothèque externe, toujours une seule page HTML.
 
-Pour publier la V2 : fusionner `v2` dans `main` après validation.
 
 ## État au 27 novembre 2026
 
