@@ -2,6 +2,27 @@
 
 L'IA au service des PME françaises.
 
+## Branche v2 : proposition de refonte (30 novembre 2026)
+
+Branche de travail, non publiée : GitHub Pages sert toujours `main`. La V1 en ligne n'est pas modifiée.
+
+Ce qui change par rapport à la V1, textes, prix et engagements identiques sauf mention :
+
+- Titre d'accueil centré sur la négociation : « Votre dossier de négociation, prêt avant le rendez-vous acheteur. » Les 20 ans au service de la grande distribution passent dans le premier paragraphe.
+- Carte « Dossier acheteur » animée sur la photo du haut de page (exemple, sources contrôlées, vous gardez la décision).
+- Bandeau de repères sur fond sombre : 20 ans, 2 jours, 30 jours de suivi, prix écrit.
+- Bandeau de logos clients en noir : Héritage, SuperGroup, Tempeos, Hudson Development, Tennis Club de Lyon (accords donnés par Pierre). Fichiers dans `assets/logos/`, récupérés sur les sites officiels puis passés en noir.
+- Trois questions de dirigeant en cartes avec icônes. Onglets d'usages en pastilles avec icônes. Encadré « Mission en cours » avec les trois indicateurs suivis.
+- Méthode en frise 1-2-3 animée au défilement.
+- Nouvelle section sombre « Les règles sont posées avant les essais » : quatre cartes reprises de la méthode et de la FAQ, sans nouvel engagement.
+- Équipe : trois repères en cartes. Témoignages avec photos de Laurent Lelimouzin et Richard Lerosey (`assets/temoins/`).
+- Témoignage de Stéphanie Lachgar (Hudson Development) préparé mais masqué (`hidden`) dans l'attente de sa phrase sur la formation IA.
+- Tarifs en trois cartes côte à côte, l'assistant installé mis en avant.
+- FAQ en cartes, appel final sur fond orange, barre « Échange de 30 min offert » sur mobile.
+- Animations désactivées si l'utilisateur a choisi de réduire les animations. Aucune bibliothèque externe, toujours une seule page HTML.
+
+Pour publier la V2 : fusionner `v2` dans `main` après validation.
+
 ## État au 27 novembre 2026
 
 - Dépôt concerné : artru-consulting/IA-PME-ALIMENTAIRE-FRANCE-
