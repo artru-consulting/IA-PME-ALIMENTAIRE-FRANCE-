@@ -2,6 +2,19 @@
 
 L'IA au service des PME françaises.
 
+## Ouverture à l'indexation (2 décembre 2026)
+
+Décision de Pierre le 2 décembre 2026 : le site sort du mode test.
+
+- Adresse publique : https://claudets.fr/ (fichier CNAME, https forcé). L'ancienne adresse GitHub Pages redirige vers claudets.fr.
+- meta robots passé en « index, follow » sur l'accueil, les mentions légales et la politique de confidentialité. La page 404 reste en noindex.
+- robots.txt : Allow: / et lien vers le sitemap.
+- sitemap.xml ajouté (accueil, mentions légales, confidentialité).
+- URL canonique et og:url pointent vers https://claudets.fr/.
+- Site déclaré dans Google Search Console.
+
+Les sections ci-dessous décrivent l'historique de la phase de test.
+
 ## Branche v2 : proposition de refonte (30 novembre 2026)
 
 Publiée sur `main` le 30 novembre 2026 après validation de Pierre.
