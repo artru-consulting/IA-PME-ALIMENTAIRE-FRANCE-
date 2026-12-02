@@ -13,6 +13,16 @@ Décision de Pierre le 2 décembre 2026 : le site sort du mode test.
 - URL canonique et og:url pointent vers https://claudets.fr/.
 - Site déclaré dans Google Search Console.
 
+## Retouches du 2 décembre 2026 (soir)
+
+Validées par Pierre le 2 décembre 2026.
+
+- Encadré « Mission en cours » retiré (et ses styles) : les références clients suffisent.
+- Accroche : « pour un développement durable de votre entreprise » retiré.
+- Bouton « Parlons de votre entreprise » et note sur l'échange offert déplacés après les trois questions. En haut de page, le bouton principal devient « Par où commencer », qui descend vers les trois questions.
+- Barre « Échange de 30 min offert » sur mobile : n'apparaît qu'une fois les trois questions passées.
+- Méthode : titre « Commencer petit. Vérifier. Puis étendre. » remplacé par « Observer. Installer. Mesurer. » ; l'introduction précise que l'on commence par le dirigeant, une équipe ou plusieurs à la fois selon la taille de l'entreprise.
+
 Les sections ci-dessous décrivent l'historique de la phase de test.
 
 ## Branche v2 : proposition de refonte (30 novembre 2026)
