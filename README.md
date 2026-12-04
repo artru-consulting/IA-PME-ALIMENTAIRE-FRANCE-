@@ -2,6 +2,20 @@
 
 L'IA au service des PME françaises.
 
+## Mesure d'audience Umami (4 décembre 2026)
+
+Décision de Pierre le 4 décembre 2026 : mesure d'audience sans bandeau de consentement, base intérêt légitime, avec droit d'opposition sur la page confidentialité.
+
+- Script Umami Cloud (site « Claudets.fr », compte en région EU Francfort, offre Hobby, conservation 6 mois) dans le head des quatre pages : accueil, mentions légales, confidentialité, 404. Une seule occurrence par page.
+- Événements par attributs natifs `data-umami-event`, avec une propriété `emplacement` (aucune donnée personnelle) :
+  - `clic-calendly` : en-tete, haut-de-page, contact, barre-mobile (les liens `data-rendez-vous` reçoivent l'adresse Calendly par le script de la page).
+  - `clic-email` : contact, mentions-legales, confidentialite.
+  - `clic-telephone` : contact, mentions-legales.
+- Non installés faute d'élément réel sur le site : `formulaire-envoye` (aucun formulaire) et `clic-offre` (les cartes de tarifs n'ont pas de bouton).
+- Paramètres UTM : Umami enregistre l'adresse complète de la page, paramètres compris. Les redirections www, http et github.io conservent les paramètres.
+- Politique de confidentialité : section « Mesure d'audience » et bouton « Désactiver la mesure sur ce navigateur » (clé localStorage `umami.disabled`, reconnue par Umami).
+- Test local Playwright (script construit depuis les sources Umami, envois interceptés) : page vue avec UTM, 8 événements attendus, aucun cookie, aucun envoi après désactivation.
+
 ## Ouverture à l'indexation (2 décembre 2026)
 
 Décision de Pierre le 2 décembre 2026 : le site sort du mode test.
