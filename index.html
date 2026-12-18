@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Claudets.fr : IA pour les PME, fabricants et distributeurs</title>
-<meta name="description" content="Claudets accompagne les PME, fabricants et distributeurs de produits alimentaires et non alimentaires, dans leurs usages de l’IA au quotidien : négociation, commerciaux terrain, administration des ventes.">
+<title>Claudets.fr : votre assistant IA installé dans votre PME en 2 jours</title>
+<meta name="description" content="Claudets installe l’IA dans les PME et les ETI, sur leurs outils et avec leurs équipes : devis, relances, comptes rendus, reporting. Diagnostic, installation en 2 jours, suivi. Près de Lyon et à distance.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#172321">
 <meta name="color-scheme" content="light">
@@ -13,8 +13,8 @@
 <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claudets.fr">
-<meta property="og:title" content="Claudets.fr : l’IA au service des PME qui fournissent la grande distribution.">
-<meta property="og:description" content="Fabricants et distributeurs de produits alimentaires et non alimentaires : des usages de l’IA construits avec vos équipes, sur vos outils.">
+<meta property="og:title" content="Claudets.fr : votre assistant IA, installé dans votre PME en 2 jours.">
+<meta property="og:description" content="Courriers, devis, relances, comptes rendus, reporting : un assistant IA réglé sur vos outils, installé en 2 jours, avec 30 jours de suivi.">
 <meta property="og:url" content="https://claudets.fr/">
 <meta property="og:locale" content="fr_FR">
 <style>
@@ -405,6 +405,47 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  .mobile-cta.show{transform:none;visibility:visible;transition:transform .35s var(--ease),visibility 0s}
  .mobile-cta .button{width:100%;box-shadow:0 12px 30px -10px rgba(23,35,33,.55)}
 }
+
+/* Accueil toutes PME : carte du matin */
+.morning{margin-top:0;padding:26px 28px 22px;font-size:1rem}
+.morning ul{grid-template-columns:1fr}
+.morning-hello{font-size:1.35rem;font-weight:700;letter-spacing:-.015em;margin:4px 0 14px}
+.morning li{padding:12px 0}
+.morning-item{display:flex;flex-direction:column;line-height:1.3}
+.morning-item small{font-size:.9rem;color:var(--muted)}
+.hero-visual .morning{box-shadow:var(--shadow),0 40px 80px -40px rgba(184,50,23,.35)}
+
+/* Bandeau secteur */
+.sector{padding:28px 0 0}
+.sector-inner{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:24px 30px;border-radius:var(--radius);background:var(--sage)}
+.sector-copy{display:flex;align-items:center;gap:18px;margin:0;max-width:none}
+.sector-copy .q-icon{margin:0;background:#fff;flex:none}
+.sector-copy>span:last-child{display:flex;flex-direction:column;gap:2px}
+.sector-copy strong{font-size:1.2rem}
+.sector-copy>span:last-child>span{color:var(--muted);font-size:1rem}
+.sector-inner .text-link{flex:none}
+.sector-inner .text-link .icon{width:18px;height:18px}
+
+/* Métiers */
+.jobs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.job{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);padding:24px 22px;transition:transform .3s var(--ease),box-shadow .3s}
+.job:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.job .q-icon{width:46px;height:46px;border-radius:12px;margin-bottom:16px}
+.job .q-icon .icon{width:23px;height:23px}
+.job h3{font-size:1.15rem;margin-bottom:8px}
+.job p{font-size:.98rem;line-height:1.5;color:var(--muted);margin:0}
+@media(max-width:1100px){.jobs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.jobs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .jobs{grid-template-columns:1fr;gap:12px}
+ .job{display:grid;grid-template-columns:46px 1fr;column-gap:16px;padding:18px}
+ .job .q-icon{grid-row:1/3;margin:0}
+ .job h3{margin-bottom:4px}
+ .sector-inner{flex-direction:column;align-items:flex-start;padding:22px}
+ .sector-copy{align-items:flex-start}
+ .morning{padding:20px 20px 18px}
+ .morning-hello{font-size:1.15rem}
+}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="5b8cfaeb-9d3c-461e-b1b8-1beb05beb15d"></script>
 </head>
@@ -438,6 +479,13 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l1.8 4.5-2.3 1.5a11 11 0 0 0 6.5 6.5l1.5-2.3 4.5 1.8V19a1.5 1.5 0 0 1-1.6 1.5C10.5 20 4 13.5 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></symbol>
  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.2 2.9 5.87 6.48.94-4.69 4.57 1.11 6.45L12 16.98l-5.8 3.05 1.11-6.45L2.62 9.01l6.48-.94Z"/></symbol>
+
+ <symbol id="i-euro" viewBox="0 0 24 24"><path d="M17.5 6.5A6.5 6.5 0 1 0 17.5 17.5M4 10.5h9M4 13.5h9"/></symbol>
+ <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3.5 10v4h3l7 4.5v-13L6.5 10z"/><path d="M6.5 14l1.5 5.5h2.5M17 9a4 4 0 0 1 0 6M19.5 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+ <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5s1.2-6.1 3.5-8.5z"/></symbol>
+ <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9M7.8 5.3l8.4 4.5"/></symbol>
+ <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6h11v10h-11zM13.5 9.5h4l3 3.5v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H10l-4.5 3.5v-3.5H4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
 </svg>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="header">
@@ -445,7 +493,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   <a class="brand" href="./" aria-label="Claudets.fr : L’IA au service des PME françaises : accueil"><span class="wordmark" aria-hidden="true">Claudets<span class="wordmark-domain">.fr</span></span><span class="brand-tagline">L’IA au service des PME françaises</span></a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <nav class="nav" id="navigation" aria-label="Navigation principale">
-   <a href="#avant-apres">Les usages</a><a href="#methode">La méthode</a><a href="#references">Références</a><a href="#tarifs">Les tarifs</a>
+   <a href="#avant-apres">Les usages</a><a href="#methode">La méthode</a><a href="#tarifs">Les tarifs</a><a href="grande-distribution/">Grande distribution</a>
    <a class="button" href="#contact" data-rendez-vous rel="noopener" data-umami-event="clic-calendly" data-umami-event-emplacement="en-tete">Parlons-en</a>
   </nav>
  </div>
@@ -454,22 +502,22 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  <section class="hero" aria-labelledby="titre">
   <div class="wrap hero-grid">
    <div class="hero-copy">
-    <p class="eyebrow">PME et ETI fournisseurs de la distribution · alimentaire et non alimentaire</p>
-    <h1 id="titre">L’IA au service des PME qui fournissent <em>la grande distribution.</em></h1>
-    <p class="hero-lead"><strong>20 ans d’expérience</strong> au service des marques et de la grande distribution. Nous installons l’IA dans vos équipes, <strong>de la préparation des négociations au terrain et à l’administration des ventes</strong>.</p>
+    <p class="eyebrow">Dirigeants de PME et d’ETI · Lyon et à distance</p>
+    <h1 id="titre">Votre assistant IA, installé dans votre PME <em>en 2 jours.</em></h1>
+    <p class="hero-lead"><strong>Plus de 20 ans à diriger des équipes.</strong> Nous installons l’IA sur vos outils, avec vos équipes, pour vos tâches de tous les jours : <strong>courriers, devis, relances, comptes rendus, reporting</strong>. Vous gardez les décisions.</p>
     <div class="hero-actions"><a class="button" href="#questions-patron">Par où commencer <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a><a class="text-link" href="#avant-apres">Voir les usages</a></div>
    </div>
    <figure class="hero-visual">
-    <img class="hero-photo" src="assets/commercial-rayon.webp" width="1080" height="705" alt="Un commercial équipé d'une tablette dans un rayon de supermarché" fetchpriority="high" decoding="async">
-    <div class="dossier" aria-label="Exemple de dossier préparé pour un rendez-vous acheteur">
-     <div class="dossier-head"><span class="dossier-title"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>Dossier acheteur</span><span class="dossier-tag">Exemple</span></div>
+    <div class="dossier morning" aria-label="Exemple de matinée préparée par un assistant IA">
+     <div class="dossier-head"><span class="dossier-title"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>8 h 02 · Votre matin</span><span class="dossier-tag">Exemple</span></div>
+     <p class="morning-hello">Bonjour, voici ce qui vous attend aujourd’hui.</p>
      <ul>
-      <li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span>Ventes des 12 derniers mois</li>
-      <li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span>Évolution des coûts</li>
-      <li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span>Engagements de l’an dernier</li>
-      <li class="pending"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l3 2"/></svg></span>Arguments et questions à poser<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></li>
+      <li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span><span class="morning-item"><strong>3 mails à traiter</strong><small>sur les 27 reçus cette nuit</small></span></li>
+      <li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span><span class="morning-item"><strong>10 h : rendez-vous client</strong><small>le dossier est prêt dans votre agenda</small></span></li>
+      <li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span><span class="morning-item"><strong>2 factures en retard de paiement</strong><small>les relances sont prêtes à valider</small></span></li>
+      <li class="pending"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l3 2"/></svg></span><span class="morning-item"><strong>Réponse au mail de Mme Martin</strong><small>en préparation</small></span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></li>
      </ul>
-     <div class="dossier-foot"><span class="badge">Vous gardez la décision</span><small>Sources contrôlées</small></div>
+     <div class="dossier-foot"><span class="badge">Vous relisez, vous décidez</span><small>Rien ne part sans votre accord</small></div>
     </div>
    </figure>
   </div>
@@ -478,13 +526,14 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  <section class="proof" aria-label="Repères">
   <div class="wrap">
    <ul class="stats" role="list" style="list-style:none;margin:0;padding:0">
-    <li class="stat reveal"><span class="stat-value"><span data-count="20">20</span> ans</span><span class="stat-label">à diriger des agences au service de la grande distribution</span></li>
+    <li class="stat reveal"><span class="stat-value"><span data-count="20">20</span> ans</span><span class="stat-label">à diriger des agences et leurs équipes</span></li>
     <li class="stat reveal" style="--d:.08s"><span class="stat-value"><span data-count="2">2</span> jours</span><span class="stat-label">pour installer l’assistant et le prendre en main</span></li>
     <li class="stat reveal" style="--d:.16s"><span class="stat-value"><span data-count="30">30</span> jours</span><span class="stat-label">de suivi compris après l’installation</span></li>
     <li class="stat reveal" style="--d:.24s"><span class="stat-value">Prix écrit</span><span class="stat-label">affiché sur ce site et repris au devis</span></li>
    </ul>
   </div>
  </section>
+
  <section class="clients" id="references" aria-labelledby="titre-references">
   <div class="wrap clients-inner">
    <p class="clients-title" id="titre-references">Ils ont fait appel à nous</p>
@@ -498,16 +547,25 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   </div>
  </section>
 
+ <section class="sector" aria-label="Page dédiée aux fournisseurs de la grande distribution">
+  <div class="wrap">
+   <div class="sector-inner reveal">
+    <p class="sector-copy"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></span><span><strong>Vous fournissez la grande distribution&nbsp;?</strong><span>Négociations annuelles, commerciaux terrain, administration des ventes : une page vous est consacrée.</span></span></p>
+    <a class="text-link" href="grande-distribution/" data-umami-event="clic-secteur" data-umami-event-emplacement="bandeau-accueil">Voir la page grande distribution <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+   </div>
+  </div>
+ </section>
+
  <section class="section" aria-labelledby="questions-patron">
   <div class="wrap">
    <div class="questions-head">
     <div><p class="eyebrow">Le point de départ</p><h2 id="questions-patron">Trois questions que se pose un dirigeant de PME.</h2></div>
-    <p class="lead">L’IA prend en charge une partie de la collecte, de la saisie et de la veille. Vos équipes gardent la relation et les décisions.</p>
+    <p class="lead">L’IA prend une partie de la saisie, des relances et de la mise en forme. Vous et vos équipes gardez la relation et les décisions.</p>
    </div>
    <div class="q-cards">
-    <article class="q-card reveal"><span class="q-num">01</span><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-handshake"/></svg></span><h3>Vos dossiers de négociation sont-ils prêts avant le rendez-vous acheteur&nbsp;?</h3><p>Ventes par client, évolution des coûts, historique des échanges, engagements de l'an dernier : tout existe, mais dans des fichiers et des boîtes mail différents. Les rassembler prend des jours, au moment où l'agenda est le plus chargé.</p></article>
-    <article class="q-card reveal" style="--d:.1s"><span class="q-num">02</span><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span><h3>Combien de temps mes commerciaux passent-ils vraiment à vendre&nbsp;?</h3><p>Entre les photos de rayon, les relevés de prix et les comptes rendus du soir, combien de temps part à collecter et recopier l’information&nbsp;? Ce temps mérite d’être mesuré, puis réduit lorsque l’IA peut aider.</p></article>
-    <article class="q-card reveal" style="--d:.2s"><span class="q-num">03</span><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-relay"/></svg></span><h3>Si mon ADV s’absente trois jours, qui prend le relais&nbsp;?</h3><p>Les règles de chaque client, les conditionnements et les exceptions sont-ils documentés&nbsp;? Quand ce savoir repose sur une seule personne, une absence peut désorganiser le traitement des commandes.</p></article>
+    <article class="q-card reveal"><span class="q-num">01</span><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><h3>Combien d’heures par semaine partent dans l’administratif&nbsp;?</h3><p>Commercial, financier, communication, service client : dans une PME, chacun porte plusieurs casquettes. Les mails, les devis, les relances et les comptes rendus passent avant les clients et les équipes.</p></article>
+    <article class="q-card reveal" style="--d:.1s"><span class="q-num">02</span><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg></span><h3>Vos équipes utilisent-elles déjà l’IA, chacune dans son coin&nbsp;?</h3><p>Des comptes gratuits, des usages dispersés, des documents de l’entreprise copiés sans règle. Et personne ne sait ce que ça rapporte.</p></article>
+    <article class="q-card reveal" style="--d:.2s"><span class="q-num">03</span><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-relay"/></svg></span><h3>Si une personne clé s’absente, qui sait faire&nbsp;?</h3><p>Les habitudes de chaque client, les exceptions, les bons modèles de documents : quand ce savoir tient dans une seule tête, une absence bloque tout un service.</p></article>
    </div>
    <div class="questions-cta">
     <div class="hero-actions"><a class="button" href="#contact" data-rendez-vous rel="noopener" data-umami-event="clic-calendly" data-umami-event-emplacement="haut-de-page">Parlons de votre entreprise <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
@@ -518,41 +576,22 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 
  <section class="section usages" id="avant-apres" aria-labelledby="usages">
   <div class="wrap">
-   <div class="usages-top"><div><p class="eyebrow">Les usages</p><h2 id="usages">Ce que l’IA peut faire dans votre métier.</h2></div><p>Une tâche qui revient. Des informations dispersées. Du temps à y passer. C’est là que nous cherchons un premier usage utile.</p></div>
-   <div class="tabs" aria-label="Choisir un usage"><a id="tab-marketing" href="#usage-marketing"><svg class="icon" aria-hidden="true"><use href="#i-handshake"/></svg>Négociations &amp; direction</a><a id="tab-commercial" href="#usage-commercial"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg>Commerciaux terrain</a><a id="tab-adv" href="#usage-adv"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>Administration des ventes</a></div>
-   <div class="tab-panel" id="usage-marketing" aria-labelledby="tab-marketing">
-    <div class="use-copy"><h3>Votre dossier client, prêt avant le rendez-vous acheteur.</h3><p>Avant une négociation, rassemblez vos ventes, vos coûts et l’historique des échanges. Pour la veille, demandez une synthèse sourcée plutôt qu’une pile de liens à parcourir.</p><ul class="use-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Préparer un dossier par client</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Synthétiser les tendances et les lancements</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Retrouver les décisions et les engagements pris</li></ul></div>
-    <div class="work-sample" aria-label="Exemple de dossier pour un rendez-vous acheteur">
-     <h4><span class="live" aria-hidden="true"></span>Un dossier pour votre rendez-vous acheteur</h4>
-     <div class="sample-source"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><span>Vos documents + les sources que vous retenez</span></div>
-     <div class="sample-arrow" aria-hidden="true"><svg class="icon"><use href="#i-down"/></svg></div>
-     <dl><div class="sample-row"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><div><dt>Les faits</dt><dd>Historique des ventes et des échanges, évolution des coûts</dd></div></div><div class="sample-row"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg><div><dt>La préparation</dt><dd>Arguments à étayer et questions à poser</dd></div></div></dl>
-     <span class="badge">Vous gardez la décision</span><p class="sample-note">Exemple de scénario. Les chiffres et les sources sont contrôlés avant utilisation.</p>
-    </div>
-   </div>
-   <div class="tab-panel" id="usage-commercial" aria-labelledby="tab-commercial">
-    <div class="use-copy"><h3>La visite est finie.<br>La ressaisie aussi&nbsp;?</h3><p>Une photo du rayon et un message vocal en sortie de magasin : un assistant peut préparer le relevé et le compte rendu. Le commercial vérifie, complète et valide.</p><ul class="use-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Rassembler les informations de la visite</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Préparer le compte rendu et les actions à suivre</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mettre en forme les informations pour votre suivi</li></ul></div>
-    <div class="work-sample" aria-label="Exemple de compte rendu préparé par un assistant">
-     <h4><span class="live" aria-hidden="true"></span>Un compte rendu prêt à relire</h4>
-     <img class="use-photo" src="assets/commerciale-terrain.webp" width="1080" height="812" alt="Une commerciale relève des informations sur les produits en magasin" loading="lazy" decoding="async">
-     <div class="sample-source"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><span>La photo du rayon + le message du commercial</span><svg class="icon" aria-hidden="true" style="margin-left:auto"><use href="#i-mic"/></svg></div>
-     <div class="sample-arrow" aria-hidden="true"><svg class="icon"><use href="#i-down"/></svg></div>
-     <dl><div class="sample-row"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg><div><dt>Observations</dt><dd>Produits présents, prix visibles, points à vérifier</dd></div></div><div class="sample-row"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><div><dt>Suite de la visite</dt><dd>Demandes du chef de rayon et prochaines actions</dd></div></div></dl>
-     <span class="badge">À valider par le commercial</span>
-     <p class="sample-note">Exemple de scénario. La lecture des photos dépend de leur qualité et se vérifie.</p>
-    </div>
-   </div>
-   <div class="tab-panel" id="usage-adv" aria-labelledby="tab-adv">
-    <div class="use-copy"><h3>Moins de ressaisie.<br>Un savoir-faire partagé.</h3><p>Les commandes arrivent par mail, en PDF, au téléphone. L’assistant aide à les lire et à les préparer. Les règles propres à chaque client sont documentées avec votre ADV.</p><ul class="use-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Extraire les informations des commandes reçues</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Repérer les éléments manquants ou incohérents</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Constituer un guide utilisable par un remplaçant</li></ul></div>
-    <div class="work-sample" aria-label="Exemple de préparation d’une commande">
-     <h4><span class="live" aria-hidden="true"></span>Une commande prête à vérifier</h4>
-     <div class="sample-source"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Le mail client + vos règles de traitement</span></div>
-     <div class="sample-arrow" aria-hidden="true"><svg class="icon"><use href="#i-down"/></svg></div>
-     <dl><div class="sample-row"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg><div><dt>Informations rassemblées</dt><dd>Références, quantités, livraison demandée</dd></div></div><div class="sample-row"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><dt>Points de contrôle</dt><dd>Conditionnements, conditions client, données manquantes</dd></div></div></dl>
-     <span class="badge">À valider par l’ADV</span><p class="sample-note">Exemple de scénario. Un lien avec votre logiciel de gestion se chiffre séparément.</p>
-    </div>
-   </div>
-   <p class="use-foot"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg><span><strong>Votre besoin est ailleurs&nbsp;?</strong> Qualité, fiches produits, service consommateurs : le diagnostic permet aussi d’examiner ces tâches. Les exemples ci-dessus sont des pistes à adapter, pas des résultats promis.</span></p>
+   <div class="usages-top"><div><p class="eyebrow">Les usages</p><h2 id="usages">Ce que l’IA peut faire dans votre entreprise.</h2></div><p>Le premier jour, nous choisissons ensemble les tâches où vous perdez le plus de temps. Voici celles qui reviennent le plus souvent.</p></div>
+   <ul class="jobs" role="list">
+    <li class="job reveal"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-handshake"/></svg></span><h3>Commercial</h3><p>Un client demande un prix : le devis est prêt. Relances de prospects, fiche avant chaque rendez-vous. Vous relisez, vous envoyez.</p></li>
+    <li class="job reveal" style="--d:.04s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-scale"/></svg></span><h3>Négociation et appels d’offres</h3><p>L’assistant lit le cahier des charges et prépare un premier jet avec vos références. Avant un rendez-vous difficile : vos arguments et vos points de repli.</p></li>
+    <li class="job reveal" style="--d:.08s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-euro"/></svg></span><h3>Finance</h3><p>Relances de factures impayées prêtes à valider, tableau de suivi à jour, une vue claire de ce qui doit rentrer.</p></li>
+    <li class="job reveal" style="--d:.12s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span><h3>Comptabilité</h3><p>Pièces nommées et classées pour votre comptable, factures repérées dans vos mails, réponses préparées à ses questions. Votre comptable garde son rôle.</p></li>
+    <li class="job reveal"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-megaphone"/></svg></span><h3>Marketing et communication</h3><p>Posts, newsletters et communiqués dans votre ton, idées de sujets, calendrier de publication. Vous relisez, vous publiez.</p></li>
+    <li class="job reveal" style="--d:.04s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span><h3>Site internet</h3><p>Pages et textes de votre site rédigés et mis à jour, sans repasser par un prestataire à chaque modification.</p></li>
+    <li class="job reveal" style="--d:.08s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span><h3>Offre et produits</h3><p>Plaquette, fiches produits, argumentaire et réponses aux questions fréquentes, écrits de façon homogène, en plusieurs langues si besoin.</p></li>
+    <li class="job reveal" style="--d:.12s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></span><h3>Logistique</h3><p>Suivi des commandes et des livraisons, relances fournisseurs, plannings : moins d’appels pour savoir où en est une commande.</p></li>
+    <li class="job reveal"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span><h3>Reporting</h3><p>Chaque lundi, une page : vos chiffres clés, ce qui bouge, ce qui demande votre décision. L’assistant lit vos fichiers et vos outils actuels.</p></li>
+    <li class="job reveal" style="--d:.04s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-relay"/></svg></span><h3>Ressources humaines</h3><p>Offres d’emploi, réponses aux candidats, trames d’entretien, notes internes, réponses aux questions courantes du personnel. Les décisions restent les vôtres.</p></li>
+    <li class="job reveal" style="--d:.08s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Comptes rendus de réunion</h3><p>À partir de vos notes ou d’un enregistrement : le compte rendu, la liste de ce que chacun doit faire, puis les relances. Si vous enregistrez, vous prévenez les participants.</p></li>
+    <li class="job reveal" style="--d:.12s"><span class="q-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Clients et réclamations</h3><p>Réponses calmes et précises, historique du dossier retrouvé, suivi jusqu’à la résolution. Avis en ligne et questions fréquentes compris.</p></li>
+   </ul>
+   <p class="use-foot"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg><span><strong>Votre besoin n’est pas dans la liste&nbsp;?</strong> Nous en parlons pendant l’échange de 30 minutes. Ces exemples sont des pistes à adapter, pas des résultats promis.</span></p>
   </div>
  </section>
 
@@ -575,11 +614,11 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 
  <section class="section rules" aria-labelledby="regles">
   <div class="wrap">
-   <div class="rules-head"><div><p class="eyebrow">Avant tout essai</p><h2 id="regles">Les règles sont posées avant les essais.</h2></div><p>Données utilisables, accès autorisés et validations humaines sont définis avec vous. Votre informatique est associée dès le départ.</p></div>
+   <div class="rules-head"><div><p class="eyebrow">Avant tout essai</p><h2 id="regles">Les règles sont posées avant les essais.</h2></div><p>Données utilisables, accès autorisés et validations humaines sont définis avec vous, par écrit. Si vous avez un service informatique ou un prestataire, il est associé dès le départ.</p></div>
    <ul class="rule-grid" role="list">
-    <li class="rule reveal"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg></span><h3>Les données utilisables</h3><p>Nous décidons ensemble quelles données peuvent être utilisées, par qui et dans quel outil. Vos conditions négociées sont traitées avec le plus de précaution.</p></li>
+    <li class="rule reveal"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg></span><h3>Les données utilisables</h3><p>Nous décidons ensemble quelles données peuvent être utilisées, par qui et dans quel outil. Les données sensibles (prix, clients, salaires) sont traitées avec le plus de précaution.</p></li>
     <li class="rule reveal" style="--d:.08s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg></span><h3>Vos accès, vos comptes</h3><p>Les comptes sont au nom de votre entreprise. Vous gardez la maîtrise des accès et pouvez les retirer.</p></li>
-    <li class="rule reveal" style="--d:.16s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Votre informatique valide</h3><p>Elle voit les usages envisagés, les données concernées et les accès nécessaires. Elle valide avant tout essai.</p></li>
+    <li class="rule reveal" style="--d:.16s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Avec ou sans service informatique</h3><p>S’il existe, il voit les usages, les données et les accès, et il valide avant tout essai. Sinon, ces règles sont écrites avec vous.</p></li>
     <li class="rule reveal" style="--d:.24s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg></span><h3>L’humain décide</h3><p>Les essais se font à côté de votre fonctionnement habituel. Les réponses sont vérifiées et un retour en arrière est prévu.</p></li>
    </ul>
   </div>
@@ -592,14 +631,14 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
     <div class="human-copy">
      <p class="eyebrow">Qui intervient</p>
      <h2 id="equipes">Une équipe à vos côtés.</h2>
-     <p>Pendant plus de 20 ans, j’ai dirigé des agences du groupe Altavia, au service de la grande distribution. Carrefour, Auchan, Leclerc, Système U et Intermarché faisaient partie de nos clients.</p>
+     <p>Pendant plus de 20 ans, j’ai dirigé des agences du groupe Altavia et leurs équipes. Je sais ce qu’est une journée de patron : je ne vous parlerai pas comme un informaticien. Ce que j’installe chez vous, je m’en sers moi-même chaque jour.</p>
      <p>Votre équipe connaît ses clients, ses habitudes et ses exceptions. <strong>Nous construisons avec elle.</strong> Nous partons d’une tâche réelle, nous testons, puis nous décidons ensemble de la suite.</p>
      <ul class="facts" role="list">
-      <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg>20 ans au service des enseignes</li>
-      <li class="reveal" style="--d:.08s"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg>Formateur certifié Process Communication Model®</li>
+      <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-relay"/></svg>20 ans à diriger des agences et des équipes</li>
+      <li class="reveal" style="--d:.08s"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg>Formateur certifié PCM®</li>
       <li class="reveal" style="--d:.16s"><svg class="icon" aria-hidden="true"><use href="#i-km"/></svg>Basé près de Lyon, intervention partout en France</li>
      </ul>
-     <p>Le Process Communication Model® me donne des repères pour adapter ma communication, écouter les réserves et accompagner la prise en main.</p>
+     <p>PCM® me donne des repères pour adapter ma communication, écouter les réserves et accompagner la prise en main.</p>
      <p class="statement">Le temps retrouvé doit aussi servir à manager, écouter ses équipes et aller voir ses clients.</p>
     </div>
    </div>
@@ -680,7 +719,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
      </ul></div>
     </article>
    </div>
-   <div class="price-foot"><p>Licences des outils d’IA à votre charge. Appels aux modèles compris dans le volume fixé au devis. Hors Auvergne-Rhône-Alpes, les frais de déplacement sont indiqués au devis.</p><p><strong>Un projet plus intégré&nbsp;?</strong> Connexion à votre logiciel de gestion, automatisation autonome ou hébergement spécifique : diagnostic puis devis adapté.</p></div>
+   <div class="price-foot"><p>Licences des outils d’IA à votre charge. Appels aux modèles compris dans le volume fixé au devis. Hors Auvergne-Rhône-Alpes, les frais de déplacement sont indiqués au devis.</p><p><strong>Aller plus loin&nbsp;?</strong> Former une équipe, installer un agent IA qui travaille seul, le relier à votre logiciel de gestion : ces projets se chiffrent sur devis, après le diagnostic.</p></div>
   </div>
  </section>
 
@@ -688,15 +727,16 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   <div class="wrap faq-grid">
    <div class="faq-intro"><p class="eyebrow">Vos questions</p><h2 id="questions">Parlons aussi de vos réserves.</h2><p>Vous n’avez pas besoin d’avoir déjà choisi un outil pour que nous échangions.</p></div>
    <div class="faq-list">
-    <details><summary>Nous utilisons déjà Copilot. Est-ce que ça fonctionne&nbsp;?</summary><p>Oui. Si vos équipes travaillent dans Outlook, Teams et Excel, Copilot est souvent un bon point de départ. Le diagnostic vérifie ce que votre abonnement Microsoft permet déjà. Si un usage demande un autre outil, nous vous le disons avec son coût. La décision vous revient.</p></details>
-    <details><summary>Notre groupe ou notre informatique nous impose ses outils. Comment faites-vous&nbsp;?</summary><p>Nous travaillons dans ce cadre. Le diagnostic part des outils autorisés chez vous. Nous ne proposons un autre outil que si l'usage le justifie, et toujours avec l'accord de votre informatique.</p></details>
-    <details><summary>Notre service informatique doit-il être impliqué&nbsp;?</summary><p>Oui, dès le départ. Nous lui présentons les usages envisagés, les données concernées et les accès nécessaires. Il valide avant tout essai. Nous apportons la méthode métier, il garde la maîtrise de votre système.</p></details>
-    <details><summary>Et notre ERP, l'EDI avec nos clients&nbsp;?</summary><p>Les premiers usages fonctionnent à côté de vos logiciels : lire une commande, préparer un compte rendu, rassembler un dossier. Si un lien avec votre ERP devient utile, nous le chiffrons après le diagnostic, avec votre informatique ou votre intégrateur.</p></details>
-    <details><summary>Est-ce que cela risque de perturber ce qui fonctionne déjà&nbsp;?</summary><p>Les premiers essais se font à côté de votre fonctionnement habituel, sur des cas réels. Nous vérifions les réponses et les erreurs avant toute mise en service. Vous et votre informatique validez le passage à l’usage quotidien et la façon de revenir au fonctionnement précédent si nécessaire.</p></details>
+    <details><summary>Faut-il changer nos outils&nbsp;?</summary><p>Non. Nous partons de ce que vous utilisez déjà : Microsoft 365 et Copilot, Google Workspace, ChatGPT, Claude ou Gemini. Le diagnostic vérifie ce que vos abonnements permettent déjà. Si un usage demande un autre outil, nous vous le disons avec son coût. La décision vous revient.</p></details>
+    <details><summary>Nous n’avons pas de service informatique. Est-ce un problème&nbsp;?</summary><p>Non. Beaucoup de PME n’en ont pas. Avant tout essai, nous écrivons avec vous qui accède à quoi, ce qui n’entre jamais dans l’IA, où elle tourne et à quel moment un humain valide. Si vous travaillez avec un prestataire informatique, nous l’associons.</p></details>
+    <details><summary>Et si je ne suis pas à l’aise avec l’informatique&nbsp;?</summary><p>Cette offre est faite pour vous. Nous avançons à votre rythme, sur vos propres mails et vos propres dossiers. Vos équipes apprennent à se servir de l’assistant et à vérifier ce qu’il produit.</p></details>
+    <details><summary>L’assistant peut-il envoyer un mail sans moi&nbsp;?</summary><p>Non. Il prépare, vous relisez, vous validez. Un humain garde toujours la main.</p></details>
+    <details><summary>Remplace-t-il mon comptable ou mes équipes&nbsp;?</summary><p>Non. Il prépare le travail répétitif : brouillons, relances, pièces classées, comptes rendus. Votre comptable et vos équipes gardent leurs rôles, et vous gardez les décisions.</p></details>
+    <details><summary>Où vont nos données&nbsp;?</summary><p>Elles restent dans les outils que vous utilisez, avec des comptes au nom de votre entreprise. Nous les réglons pour que vos données ne servent pas à entraîner un modèle d’IA, quand l’outil le permet. Avant tout essai, nous décidons quelles données peuvent être utilisées, par qui et dans quel outil.</p></details>
+    <details><summary>Est-ce que cela risque de perturber ce qui fonctionne déjà&nbsp;?</summary><p>Les premiers essais se font à côté de votre fonctionnement habituel, sur des cas réels. Nous vérifions les réponses et les erreurs avant toute mise en service. Vous validez le passage à l’usage quotidien et la façon de revenir en arrière si nécessaire.</p></details>
     <details><summary>Et si nous souhaitons continuer sans vous&nbsp;?</summary><p>Les comptes sont au nom de votre entreprise. Vous gardez la maîtrise des accès et pouvez les retirer. Nous vous remettons la documentation, les réglages et les développements réalisés pour votre projet, dans les conditions prévues au devis. Votre équipe ou un autre prestataire peut reprendre la suite.</p></details>
-    <details><summary>Nos tarifs et nos conditions commerciales sont confidentiels. Comment fait-on&nbsp;?</summary><p>Vos conditions négociées avec vos clients font partie des données que nous traitons avec le plus de précaution. Avant tout essai, nous décidons quelles données peuvent être utilisées, par qui et dans quel outil. Nous vérifions les réglages, l’utilisation éventuelle des données pour entraîner les modèles, leur durée de conservation et l’hébergement selon la solution retenue. Les engagements et validations nécessaires sont cadrés avant l’installation.</p></details>
-    <details><summary>Et si mes équipes ne sont pas à l'aise avec l'IA&nbsp;?</summary><p>Nous commençons sur leurs tâches, à leur rythme. L’objectif est de leur rendre un service concret et de leur apprendre à vérifier le résultat. Une photo, un document ou un message vocal peuvent suffire pour un premier essai.</p></details>
-    <details><summary>Combien de temps allons-nous gagner&nbsp;?</summary><p>Nous ne vous donnons pas de chiffre avant d’avoir regardé votre travail. Nous mesurons les temps de départ, fixons un objectif, puis comparons. Si une tâche ne se prête pas à l’IA, nous vous le disons.</p></details>
+    <details><summary>Combien de temps allons-nous gagner&nbsp;?</summary><p>Je gagne environ 2 heures par jour avec ce que j’installe : c’est mon estimation, sur mon propre usage. Pour vous, nous ne donnons pas de chiffre avant d’avoir regardé votre travail. Nous mesurons les temps de départ, fixons un objectif, puis comparons. Si une tâche ne se prête pas à l’IA, nous vous le disons.</p></details>
+    <details><summary>Où intervenez-vous&nbsp;?</summary><p>Chez vous, en région lyonnaise et en Auvergne-Rhône-Alpes, ou à distance. Ailleurs en France, les frais de déplacement figurent au devis.</p></details>
    </div>
   </div>
  </section>
@@ -712,7 +752,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 <footer class="footer">
  <div class="wrap">
   <div class="footer-top"><a class="brand" href="./" aria-label="Claudets.fr : L’IA au service des PME françaises : accueil"><span class="wordmark" aria-hidden="true">Claudets<span class="wordmark-domain">.fr</span></span></a><p>Humain × Technologie = Valeur</p></div>
-  <div class="footer-bottom"><p>Claudets.fr · Pierre Artru</p><div class="footer-links"><a href="https://www.linkedin.com/in/pierre-artru-4628a413/" rel="noopener">LinkedIn</a><a href="mentions-legales/">Mentions légales</a><a href="confidentialite/">Confidentialité</a></div></div>
+  <div class="footer-bottom"><p>Claudets.fr · Pierre Artru</p><div class="footer-links"><a href="https://artruconsulting.com/" rel="noopener">Artru Consulting, conseil et PCM®</a><a href="https://www.linkedin.com/in/pierre-artru-4628a413/" rel="noopener">LinkedIn</a><a href="mentions-legales/">Mentions légales</a><a href="confidentialite/">Confidentialité</a></div></div>
   <p class="footer-nda">Édité par Artru Consulting, SAS à associé unique au capital de 2 000 € · SIRET 979 223 013 00025 · RCS Lyon 979 223 013.<br>Organisme de formation enregistré sous le n° 84 69 25063 69 auprès du préfet de la région Auvergne-Rhône-Alpes. Cet enregistrement ne vaut pas agrément de l’État.<br>Les logos sont la propriété de leurs détenteurs respectifs.</p>
   <p class="footer-france"><svg class="brand-flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="10" height="20" fill="#002654"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ed2939"/></svg><span>Claudets.fr : L’IA au service des PME françaises</span></p>
  </div>
