@@ -204,7 +204,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 .facts li{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:12px;background:var(--mist);font-size:.98rem;line-height:1.4}
 .facts .icon{color:var(--orange)}
 .statement{font-size:1.3rem;line-height:1.4;color:var(--ink)!important;border-left:3px solid var(--orange);padding-left:20px;margin-top:28px}
-.testimonials{margin-top:72px}
+.testimonials{margin-top:80px;padding-top:56px;border-top:1px solid var(--line)}
 .testimonials h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:28px}
 .testimonials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .testimonial-card{position:relative;display:flex;flex-direction:column;margin:0;padding:30px 26px 26px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:box-shadow .3s,transform .3s var(--ease)}
@@ -219,7 +219,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
 .testimonial-card figcaption span{display:flex;flex-direction:column;font-size:.98rem;line-height:1.35;color:var(--muted)}
 .testimonial-card figcaption strong{font-size:1.1rem;color:var(--ink)}
 .testimonial-company{color:var(--orange)!important;font-weight:700}
-.experts{margin-top:80px;padding-top:56px;border-top:1px solid var(--line)}
+.experts{margin-top:72px}
 .experts-head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:48px;align-items:end;margin-bottom:32px}
 .experts h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:14px}
 .experts-head p{color:var(--muted);font-size:1.08rem;margin:0}
@@ -667,6 +667,26 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
     </div>
    </div>
 
+   <div class="experts" id="experts">
+    <div class="experts-head">
+     <div><h3>Des experts choisis pour votre projet.</h3><p>Je travaille avec des experts indépendants en IA et en automatisation, basés à Lyon. Je les ai sélectionnés, rencontrés et validés un par un. Chacun intervient selon le besoin, sous ma responsabilité.</p></div>
+     <p class="experts-proof"><span class="experts-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span><strong>Notés 5/5</strong> par leurs clients sur Malt</span></p>
+    </div>
+    <ul class="expert-cards" role="list">
+     <li class="expert-card reveal"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg></span><h4>Ingénieur IA</h4><p>Construit des assistants qui cherchent dans vos documents et se connectent à vos logiciels.</p><ul class="chips" role="list"><li>Agents IA</li><li>Recherche dans vos documents</li><li>Connexion à vos logiciels</li></ul></li>
+     <li class="expert-card reveal" style="--d:.1s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></span><h4>Expert en automatisation</h4><p>Relie vos outils entre eux pour que l’information circule sans ressaisie.</p><ul class="chips" role="list"><li>n8n</li><li>Agents IA</li><li>Bases de données</li></ul></li>
+     <li class="expert-card reveal" style="--d:.2s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span><h4>Expert IA commerciale</h4><p>Automatise le suivi commercial : relances, mise à jour du CRM, réponses aux demandes simples.</p><ul class="chips" role="list"><li>Automatisation</li><li>Assistant conversationnel</li><li>Suivi des ventes</li></ul></li>
+    </ul>
+    <ul class="assurances engagements" role="list" aria-label="Nos engagements">
+     <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg><div><strong>Le livrable défini avant signature</strong><span>Vous savez ce que vous recevez avant de vous engager.</span></div></li>
+     <li class="reveal" style="--d:.06s"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><div><strong>Le délai tenu</strong><span>Le calendrier est écrit dans le devis.</span></div></li>
+     <li class="reveal" style="--d:.12s"><svg class="icon" aria-hidden="true"><use href="#i-euro"/></svg><div><strong>Le prix ferme</strong><span>Pas de dépassement sans votre accord écrit.</span></div></li>
+     <li class="reveal" style="--d:.18s"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><strong>La reprise sans frais</strong><span>Si le livrable n’est pas conforme au devis, nous le reprenons.</span></div></li>
+     <li class="reveal" style="--d:.24s"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><div><strong>Une mesure écrite</strong><span>Les temps de départ et un objectif de mesure à 90 jours, écrits au devis.</span></div></li>
+    </ul>
+    <p class="engagements-note">Ces engagements sont écrits dans chaque devis.</p>
+   </div>
+
    <div class="testimonials" id="temoignages">
     <h3>Ce qu’en disent les dirigeants.</h3>
     <div class="testimonials-grid" role="group" aria-label="Témoignages clients">
@@ -686,26 +706,6 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
       <figcaption><img src="assets/temoins/stephanie-lachgar.webp" width="240" height="240" alt="" loading="lazy" decoding="async"><span><strong>Stéphanie Lachgar</strong>Directrice générale<span class="testimonial-company">Hudson Development</span></span></figcaption>
      </figure>
     </div>
-   </div>
-
-   <div class="experts" id="experts">
-    <div class="experts-head">
-     <div><h3>Des experts choisis pour votre projet.</h3><p>Je travaille avec des experts indépendants en IA et en automatisation, basés à Lyon. Je les ai sélectionnés, rencontrés et validés un par un. Chacun intervient selon le besoin, sous ma responsabilité.</p></div>
-     <p class="experts-proof"><span class="experts-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span><strong>Notés 5/5</strong> par leurs clients sur Malt</span></p>
-    </div>
-    <ul class="expert-cards" role="list">
-     <li class="expert-card reveal"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg></span><h4>Ingénieur IA</h4><p>Construit des assistants qui cherchent dans vos documents et se connectent à vos logiciels.</p><ul class="chips" role="list"><li>Agents IA</li><li>Recherche dans vos documents</li><li>Connexion à vos logiciels</li></ul></li>
-     <li class="expert-card reveal" style="--d:.1s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></span><h4>Expert en automatisation</h4><p>Relie vos outils entre eux pour que l’information circule sans ressaisie.</p><ul class="chips" role="list"><li>n8n</li><li>Agents IA</li><li>Bases de données</li></ul></li>
-     <li class="expert-card reveal" style="--d:.2s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span><h4>Expert IA commerciale</h4><p>Automatise le suivi commercial : relances, mise à jour du CRM, réponses aux demandes simples.</p><ul class="chips" role="list"><li>Automatisation</li><li>Assistant conversationnel</li><li>Suivi des ventes</li></ul></li>
-    </ul>
-    <ul class="assurances engagements" role="list" aria-label="Nos engagements">
-     <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg><div><strong>Le livrable défini avant signature</strong><span>Vous savez ce que vous recevez avant de vous engager.</span></div></li>
-     <li class="reveal" style="--d:.06s"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><div><strong>Le délai tenu</strong><span>Le calendrier est écrit dans le devis.</span></div></li>
-     <li class="reveal" style="--d:.12s"><svg class="icon" aria-hidden="true"><use href="#i-euro"/></svg><div><strong>Le prix ferme</strong><span>Pas de dépassement sans votre accord écrit.</span></div></li>
-     <li class="reveal" style="--d:.18s"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><strong>La reprise sans frais</strong><span>Si le livrable n’est pas conforme au devis, nous le reprenons.</span></div></li>
-     <li class="reveal" style="--d:.24s"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><div><strong>Une mesure écrite</strong><span>Les temps de départ et un objectif de mesure à 90 jours, écrits au devis.</span></div></li>
-    </ul>
-    <p class="engagements-note">Ces engagements sont écrits dans chaque devis.</p>
    </div>
   </div>
  </section>
