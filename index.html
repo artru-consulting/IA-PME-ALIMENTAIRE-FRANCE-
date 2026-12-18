@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Claudets.fr : votre assistant IA installé dans votre PME en 2 jours</title>
-<meta name="description" content="Claudets installe l’IA dans les PME et les ETI, sur leurs outils et avec leurs équipes : devis, relances, comptes rendus, reporting. Diagnostic, installation en 2 jours, suivi. Près de Lyon et à distance.">
+<title>Claudets.fr : votre assistant IA installé dans votre PME en 4 demi-journées</title>
+<meta name="description" content="Claudets installe l’IA dans les PME et les ETI, sur leurs outils et avec leurs équipes : devis, relances, comptes rendus, reporting. Diagnostic, installation en 4 demi-journées, suivi. Près de Lyon et à distance.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#172321">
 <meta name="color-scheme" content="light">
@@ -13,8 +13,8 @@
 <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claudets.fr">
-<meta property="og:title" content="Claudets.fr : votre assistant IA, installé dans votre PME en 2 jours.">
-<meta property="og:description" content="Courriers, devis, relances, comptes rendus, reporting : un assistant IA réglé sur vos outils, installé en 2 jours, avec 30 jours de suivi.">
+<meta property="og:title" content="Claudets.fr : votre assistant IA, installé dans votre PME en 4 demi-journées.">
+<meta property="og:description" content="Courriers, devis, relances, comptes rendus, reporting : un assistant IA réglé sur vos outils, installé en 4 demi-journées, avec 30 jours de suivi.">
 <meta property="og:url" content="https://claudets.fr/">
 <meta property="og:locale" content="fr_FR">
 <style>
@@ -446,6 +446,31 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  .morning{padding:20px 20px 18px}
  .morning-hello{font-size:1.15rem}
 }
+
+/* Règles en trois points */
+.rules-3{grid-template-columns:repeat(3,minmax(0,1fr));counter-reset:none}
+.rule-num{display:block;font-size:.9rem;font-weight:700;letter-spacing:.08em;color:#ff9b7d;margin-bottom:18px;font-variant-numeric:tabular-nums}
+.rules-3 .rule h3{font-size:1.45rem;margin-bottom:12px}
+@media(max-width:900px){.rules-3{grid-template-columns:1fr}}
+/* Engagements */
+.engagements{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:56px}
+.engagements-note{margin:18px 0 0;font-size:.9375rem;color:var(--muted)}
+@media(max-width:1100px){.engagements{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.engagements{grid-template-columns:1fr}}
+/* Calculateur */
+.calc{background:#fff;border-top:1px solid var(--line)}
+.calc-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:64px;align-items:start}
+.calc-grid .lead{margin-top:18px}
+.calc-form{display:grid;gap:16px;padding:32px;border-radius:var(--radius);background:var(--mist)}
+.calc-form label{display:grid;gap:8px;font-size:1rem;font-weight:700}
+.calc-form input{font:inherit;font-weight:400;font-size:1.1rem;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.calc-form input:focus{outline:3px solid var(--orange);outline-offset:2px;border-color:transparent}
+.calc-result{display:block;margin-top:8px;padding:22px 24px;border-radius:12px;background:var(--ink);color:#fff;min-height:96px}
+.calc-result strong{display:block;font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.05;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.calc-result span{display:block;color:#c9d6cf;font-size:1rem;margin-top:6px}
+.calc-result .calc-empty{color:#c9d6cf;margin:0}
+@media(max-width:900px){.calc-grid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:700px){.calc-form{padding:22px}}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="5b8cfaeb-9d3c-461e-b1b8-1beb05beb15d"></script>
 </head>
@@ -503,7 +528,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   <div class="wrap hero-grid">
    <div class="hero-copy">
     <p class="eyebrow">Dirigeants de PME et d’ETI · Lyon et à distance</p>
-    <h1 id="titre">Votre assistant IA, installé dans votre PME <em>en 2 jours.</em></h1>
+    <h1 id="titre">Votre assistant IA, installé dans votre PME <em>en 4 demi-journées.</em></h1>
     <p class="hero-lead"><strong>Plus de 20 ans à diriger des équipes.</strong> Nous installons l’IA sur vos outils, avec vos équipes, pour vos tâches de tous les jours : <strong>courriers, devis, relances, comptes rendus, reporting</strong>. Vous gardez les décisions.</p>
     <div class="hero-actions"><a class="button" href="#questions-patron">Par où commencer <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a><a class="text-link" href="#avant-apres">Voir les usages</a></div>
    </div>
@@ -527,7 +552,7 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   <div class="wrap">
    <ul class="stats" role="list" style="list-style:none;margin:0;padding:0">
     <li class="stat reveal"><span class="stat-value"><span data-count="20">20</span> ans</span><span class="stat-label">à diriger des agences et leurs équipes</span></li>
-    <li class="stat reveal" style="--d:.08s"><span class="stat-value"><span data-count="2">2</span> jours</span><span class="stat-label">pour installer l’assistant et le prendre en main</span></li>
+    <li class="stat reveal" style="--d:.08s"><span class="stat-value"><span data-count="4">4</span> demi-journées</span><span class="stat-label">pour installer l’assistant et le prendre en main</span></li>
     <li class="stat reveal" style="--d:.16s"><span class="stat-value"><span data-count="30">30</span> jours</span><span class="stat-label">de suivi compris après l’installation</span></li>
     <li class="stat reveal" style="--d:.24s"><span class="stat-value">Prix écrit</span><span class="stat-label">affiché sur ce site et repris au devis</span></li>
    </ul>
@@ -600,14 +625,14 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
    <div class="method-head"><div><p class="eyebrow">La méthode</p><h2 id="chemin">Observer. Installer. Mesurer.</h2></div><p class="lead">Selon la taille de votre entreprise, nous commençons par votre propre travail de dirigeant, par une équipe ou par plusieurs à la fois. Nous avançons sur des tâches précises, avec un résultat vérifiable.</p></div>
    <ol class="timeline">
     <li class="step reveal"><span class="step-dot" aria-hidden="true">1</span><span class="step-when">Diagnostic</span><h3>Observer le travail</h3><p class="when">2 h par personne</p><p>Nous rencontrons deux personnes représentatives par équipe et regardons leurs tâches, leurs documents et leurs outils. Nous mesurons le temps passé et choisissons un usage à tester. Vous recevez une synthèse et une proposition cadrée.</p></li>
-    <li class="step reveal" style="--d:.15s"><span class="step-dot" aria-hidden="true">2</span><span class="step-when">Installation</span><h3>Installer et prendre en main</h3><p class="when">2 jours pour les usages cadrés</p><p>Nous réglons l’assistant sur vos documents et testons des cas réels. Votre équipe apprend à l’utiliser et à contrôler ses réponses. Les cas nécessitant une intégration spécifique font l’objet d’un devis.</p></li>
+    <li class="step reveal" style="--d:.15s"><span class="step-dot" aria-hidden="true">2</span><span class="step-when">Installation</span><h3>Installer et prendre en main</h3><p class="when">4 demi-journées, espacées d’une semaine</p><p>Nous réglons l’assistant sur vos documents et testons des cas réels. Entre deux séances, votre équipe s’en sert, puis nous ajustons. Elle apprend à contrôler les réponses, et vos ambassadeurs se révèlent. Les intégrations spécifiques font l’objet d’un devis.</p></li>
     <li class="step reveal" style="--d:.3s"><span class="step-dot" aria-hidden="true">3</span><span class="step-when">Suivi</span><h3>Mesurer et transmettre</h3><p class="when">30 jours de suivi · bilan à 90 jours</p><p>Nous comparons avec les temps de départ et ajustons ce qui coince. La méthode est documentée pour que les collègues concernés puissent la reprendre.</p></li>
    </ol>
    <p class="method-after">Après le diagnostic, nous fixons ensemble la date du premier essai et les étapes de mise en service.</p>
    <div class="claudifier reveal">
     <h3>Nous claudifions<br> les entreprises.</h3>
-    <div><p>Avec vos équipes, nous construisons des assistants IA qui s’appuient sur votre savoir-faire et vous aident dans votre travail quotidien. Nous rassemblons les documents utiles et formalisons les règles de travail pour l’usage choisi.</p><p><strong>Le diagnostic guide le choix de l’outil.</strong> Nous partons de vos usages et de votre environnement, PC ou Mac, Microsoft ou Google.</p>
-     <ul class="tools" role="list" aria-label="Outils avec lesquels nous travaillons"><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Microsoft Copilot</li></ul></div>
+    <div><p>Avec vos équipes, nous construisons des assistants IA qui s’appuient sur votre savoir-faire et vous aident dans votre travail quotidien. Nous rassemblons les documents utiles et formalisons les règles de travail pour l’usage choisi.</p><p><strong>Nous installons le plus souvent Claude</strong>, l’outil que nous connaissons le mieux, sur PC ou Mac, avec Microsoft ou Google. Si vos équipes travaillent déjà avec ChatGPT ou Gemini, nous partons de là. Nous ne sommes pas spécialistes de Copilot et nous vous le disons tout de suite.</p>
+     <ul class="tools" role="list" aria-label="Outils avec lesquels nous travaillons"><li>Claude</li><li>ChatGPT</li><li>Gemini</li></ul></div>
    </div>
   </div>
  </section>
@@ -615,12 +640,11 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
  <section class="section rules" aria-labelledby="regles">
   <div class="wrap">
    <div class="rules-head"><div><p class="eyebrow">Avant tout essai</p><h2 id="regles">Les règles sont posées avant les essais.</h2></div><p>Données utilisables, accès autorisés et validations humaines sont définis avec vous, par écrit. Si vous avez un service informatique ou un prestataire, il est associé dès le départ.</p></div>
-   <ul class="rule-grid" role="list">
-    <li class="rule reveal"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg></span><h3>Les données utilisables</h3><p>Nous décidons ensemble quelles données peuvent être utilisées, par qui et dans quel outil. Les données sensibles (prix, clients, salaires) sont traitées avec le plus de précaution.</p></li>
-    <li class="rule reveal" style="--d:.08s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg></span><h3>Vos accès, vos comptes</h3><p>Les comptes sont au nom de votre entreprise. Vous gardez la maîtrise des accès et pouvez les retirer.</p></li>
-    <li class="rule reveal" style="--d:.16s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Avec ou sans service informatique</h3><p>S’il existe, il voit les usages, les données et les accès, et il valide avant tout essai. Sinon, ces règles sont écrites avec vous.</p></li>
-    <li class="rule reveal" style="--d:.24s"><span class="rule-icon"><svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg></span><h3>L’humain décide</h3><p>Les essais se font à côté de votre fonctionnement habituel. Les réponses sont vérifiées et un retour en arrière est prévu.</p></li>
-   </ul>
+   <ol class="rule-grid rules-3" role="list">
+    <li class="rule reveal"><span class="rule-num">01</span><h3>Vos données restent les vôtres.</h3><p>Comptes au nom de votre entreprise, réglés pour que vos données ne servent pas à entraîner les modèles. Vous gardez les accès et pouvez les retirer.</p></li>
+    <li class="rule reveal" style="--d:.1s"><span class="rule-num">02</span><h3>Le sensible est défini avant tout essai.</h3><p>Prix, clients, salaires : nous écrivons ensemble ce qui entre dans l’IA et ce qui n’y entre jamais. Votre informatique, si vous en avez une, valide.</p></li>
+    <li class="rule reveal" style="--d:.2s"><span class="rule-num">03</span><h3>Vous gardez la décision.</h3><p>Rien ne part sans validation par quelqu’un de votre équipe. Les essais se font à côté de votre fonctionnement habituel, avec un retour en arrière prévu.</p></li>
+   </ol>
   </div>
  </section>
 
@@ -674,13 +698,28 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
      <li class="expert-card reveal" style="--d:.1s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></span><h4>Expert en automatisation</h4><p>Relie vos outils entre eux pour que l’information circule sans ressaisie.</p><ul class="chips" role="list"><li>n8n</li><li>Agents IA</li><li>Bases de données</li></ul></li>
      <li class="expert-card reveal" style="--d:.2s"><span class="expert-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span><h4>Expert IA commerciale</h4><p>Automatise le suivi commercial : relances, mise à jour du CRM, réponses aux demandes simples.</p><ul class="chips" role="list"><li>Automatisation</li><li>Assistant conversationnel</li><li>Suivi des ventes</li></ul></li>
     </ul>
-    <ul class="assurances" role="list">
-     <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg><div><strong>Un seul interlocuteur</strong><span>Vous traitez avec moi, du devis au bilan. Je réponds du travail de chacun.</span></div></li>
-     <li class="reveal" style="--d:.08s"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg><div><strong>Confidentialité</strong><span>Les experts n’ont accès qu’à ce que le projet demande, avec vos règles. Vous pouvez retirer ces accès à tout moment.</span></div></li>
-     <li class="reveal" style="--d:.16s"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><strong>Sécurité vérifiée</strong><span>Avant la mise en service : qui accède à quoi, où vont les données, ce qui est conservé.</span></div></li>
-     <li class="reveal" style="--d:.24s"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg><div><strong>Hébergement en France</strong><span>Quand nous hébergeons vos assistants, c’est en France. Les modèles d’IA comme Claude ou ChatGPT sont américains : avant toute mise en service, nous vous disons lesquels sont utilisés, où passent vos données et ce qui est conservé.</span></div></li>
+    <ul class="assurances engagements" role="list" aria-label="Nos engagements">
+     <li class="reveal"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg><div><strong>Le livrable défini avant signature</strong><span>Vous savez ce que vous recevez avant de vous engager.</span></div></li>
+     <li class="reveal" style="--d:.06s"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><div><strong>Le délai tenu</strong><span>Le calendrier est écrit dans le devis.</span></div></li>
+     <li class="reveal" style="--d:.12s"><svg class="icon" aria-hidden="true"><use href="#i-euro"/></svg><div><strong>Le prix ferme</strong><span>Pas de dépassement sans votre accord écrit.</span></div></li>
+     <li class="reveal" style="--d:.18s"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><strong>La reprise sans frais</strong><span>Si le livrable n’est pas conforme au devis, nous le reprenons.</span></div></li>
+     <li class="reveal" style="--d:.24s"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><div><strong>Une mesure écrite</strong><span>Les temps de départ et un objectif de mesure à 90 jours, écrits au devis.</span></div></li>
     </ul>
+    <p class="engagements-note">Ces engagements sont écrits dans chaque devis.</p>
    </div>
+  </div>
+ </section>
+
+ <section class="section calc" id="attente" aria-labelledby="titre-attente">
+  <div class="wrap calc-grid">
+   <div><p class="eyebrow">Un ordre de grandeur</p><h2 id="titre-attente">Combien vous coûte le temps que vous décrivez&nbsp;?</h2><p class="lead">Entrez vos propres chiffres. Ce n’est pas un gain promis : c’est ce que coûtent aujourd’hui les tâches que vous voudriez sortir de l’agenda. Le diagnostic mesure ensuite ce que l’IA peut en prendre.</p></div>
+   <form class="calc-form" aria-describedby="calc-note">
+    <label><span>Heures par semaine passées sur ces tâches, par personne</span><input type="number" inputmode="decimal" min="0" max="40" step="0.5" name="heures" placeholder="ex. 4"></label>
+    <label><span>Coût horaire chargé (€)</span><input type="number" inputmode="decimal" min="0" max="500" step="1" name="cout" placeholder="ex. 35"></label>
+    <label><span>Personnes concernées</span><input type="number" inputmode="numeric" min="1" max="250" step="1" name="personnes" placeholder="ex. 3"></label>
+    <output class="calc-result" for="heures cout personnes" aria-live="polite"><span class="calc-empty">Remplissez les trois cases pour voir le résultat.</span></output>
+    <p class="sample-note" id="calc-note">Calcul : heures × coût horaire × personnes × 4,33 semaines. Aucune valeur n’est pré-remplie et rien n’est enregistré.</p>
+   </form>
   </div>
  </section>
 
@@ -695,31 +734,31 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
       <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>En général deux personnes par équipe : l'une vit les difficultés au quotidien, l'autre est déjà à l'aise avec les outils.</span></li>
       <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Un rapport par personne : tâches, possibilités, temps en jeu.</span></li>
       <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>À partir de 3 personnes, synthèse à la direction et feuille de route à 90 jours comprises.</span></li>
-      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Plafonné à 1 750 € HT par service. <strong>50 % déduits</strong> de la mission engagée dans les trois mois.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Plafonné à <strong>1 750 € HT</strong> par service.</span></li>
      </ul></div>
     </article>
     <article class="offer offer-main reveal" style="--d:.1s">
      <span class="offer-flag">30 jours de suivi compris</span>
      <span class="offer-step">Étape 2</span><h3>L’assistant installé</h3><p class="offer-label">Passer à la pratique</p>
-     <p class="price">3 500 € <small>HT</small></p><p class="unit">les 2 jours</p>
+     <p class="price">3 500 € <small>HT</small></p><p class="unit">les 4 demi-journées</p>
      <div class="offer-details"><ul>
       <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Jusqu’à <strong>3 usages</strong> choisis et écrits avec vous.</span></li>
-      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Installation sur vos outils et prise en main avec les personnes concernées.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>4 demi-journées espacées, pour tester entre deux séances. Installation sur vos outils et prise en main avec les personnes concernées.</span></li>
       <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>30 jours de suivi compris.</strong></span></li>
       <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Si un livrable n’est pas conforme au devis, nous le reprenons sans frais. Pas de dépassement de prix sans votre accord écrit.</span></li>
      </ul></div>
     </article>
     <article class="offer reveal" style="--d:.2s">
-     <span class="offer-step">Étape 3 · optionnelle</span><h3>Le suivi</h3><p class="offer-label">Ajuster dans la durée</p>
-     <p class="price"><small>dès</small> 150 € <small>HT / mois</small></p><p class="unit">après les 30 jours compris</p>
+     <span class="offer-step">Étape 3 · optionnelle</span><h3>SAV et suivi</h3><p class="offer-label">Après les 30 jours compris</p>
+     <p class="price"><small>dès</small> 150 € <small>HT / mois</small></p><p class="unit">deux formules, 3 mois minimum</p>
      <div class="offer-details"><ul>
-      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Assistance · 150 € HT/mois.</strong> Résolution des incidents, réponse sous 2 jours ouvrés.</span></li>
-      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Suivi · 290 € HT/mois.</strong> Un point de 30 minutes chaque mois et une heure d’ajustements.</span></li>
-      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Sans engagement pendant les 30 premiers jours, puis 3 mois minimum.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>SAV · 150 € HT/mois.</strong> On répare quand ça coince : réponse sous 2 jours ouvrés, jusqu’à 1 heure par mois.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Suivi et évolutions · 290 € HT/mois.</strong> Le SAV, plus un point de 30 minutes chaque mois et une heure d’ajustements : l’assistant progresse avec vos besoins.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>3 mois minimum, puis mois par mois avec un mois de préavis.</span></li>
      </ul></div>
     </article>
    </div>
-   <div class="price-foot"><p>Licences des outils d’IA à votre charge. Appels aux modèles compris dans le volume fixé au devis. Hors Auvergne-Rhône-Alpes, les frais de déplacement sont indiqués au devis.</p><p><strong>Aller plus loin&nbsp;?</strong> Former une équipe, installer un agent IA qui travaille seul, le relier à votre logiciel de gestion : ces projets se chiffrent sur devis, après le diagnostic.</p></div>
+   <div class="price-foot"><p>Licences des outils d’IA à votre charge. Appels aux modèles compris dans le volume fixé au devis. Hors Auvergne-Rhône-Alpes, les frais de déplacement sont indiqués au devis.</p><p><strong>Agents IA.</strong> Un agent qui travaille seul (relances, saisie, tri des demandes) : mise en place sur devis après le diagnostic, puis suivi et maintenance à <strong>290 € HT par mois et par agent</strong>. Formation d’une équipe ou connexion à votre logiciel de gestion : sur devis.</p></div>
   </div>
  </section>
 
@@ -727,7 +766,8 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   <div class="wrap faq-grid">
    <div class="faq-intro"><p class="eyebrow">Vos questions</p><h2 id="questions">Parlons aussi de vos réserves.</h2><p>Vous n’avez pas besoin d’avoir déjà choisi un outil pour que nous échangions.</p></div>
    <div class="faq-list">
-    <details><summary>Faut-il changer nos outils&nbsp;?</summary><p>Non. Nous partons de ce que vous utilisez déjà : Microsoft 365 et Copilot, Google Workspace, ChatGPT, Claude ou Gemini. Le diagnostic vérifie ce que vos abonnements permettent déjà. Si un usage demande un autre outil, nous vous le disons avec son coût. La décision vous revient.</p></details>
+    <details><summary>Quel outil installez-vous&nbsp;?</summary><p>Le plus souvent Claude, que nous connaissons le mieux et qui s’installe à côté de vos outils actuels, Microsoft ou Google. Si vos équipes utilisent déjà ChatGPT ou Gemini, nous partons de là. Le coût des licences est annoncé avant : comptez quelques dizaines d’euros par personne et par mois.</p></details>
+    <details><summary>Nous avons déjà Copilot. Est-ce que ça fonctionne&nbsp;?</summary><p>Nous ne sommes pas spécialistes de Copilot et nous vous le disons tout de suite. Si votre groupe l’impose, nous regardons avec votre informatique si Claude peut s’ajouter pour les usages choisis. Sinon, nous vous le dirons dès l’échange de 30 minutes plutôt que de vous faire perdre du temps.</p></details>
     <details><summary>Nous n’avons pas de service informatique. Est-ce un problème&nbsp;?</summary><p>Non. Beaucoup de PME n’en ont pas. Avant tout essai, nous écrivons avec vous qui accède à quoi, ce qui n’entre jamais dans l’IA, où elle tourne et à quel moment un humain valide. Si vous travaillez avec un prestataire informatique, nous l’associons.</p></details>
     <details><summary>Et si je ne suis pas à l’aise avec l’informatique&nbsp;?</summary><p>Cette offre est faite pour vous. Nous avançons à votre rythme, sur vos propres mails et vos propres dossiers. Vos équipes apprennent à se servir de l’assistant et à vérifier ce qu’il produit.</p></details>
     <details><summary>L’assistant peut-il envoyer un mail sans moi&nbsp;?</summary><p>Non. Il prépare, vous relisez, vous validez. Un humain garde toujours la main.</p></details>
@@ -817,6 +857,22 @@ h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
   });
   nav.querySelectorAll('a').forEach(link => link.addEventListener('click',closeMenu));
   document.addEventListener('keydown',event => {if(event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true'){closeMenu();toggle.focus();}});
+ }
+
+
+ // Calculateur du coût de l'attente (aucune valeur par défaut)
+ const calcForm = document.querySelector('.calc-form');
+ if (calcForm) {
+  const out = calcForm.querySelector('.calc-result');
+  const fmt = n => new Intl.NumberFormat('fr-FR', {maximumFractionDigits: 0}).format(n);
+  const update = () => {
+   const h = parseFloat(calcForm.heures.value), c = parseFloat(calcForm.cout.value), p = parseFloat(calcForm.personnes.value);
+   if (!(h > 0 && c > 0 && p > 0)) { out.innerHTML = '<span class="calc-empty">Remplissez les trois cases pour voir le résultat.</span>'; return; }
+   const hours = h * p * 4.33, euros = hours * c;
+   out.innerHTML = '<strong>' + fmt(euros) + ' € par mois</strong><span>soit environ ' + fmt(hours) + ' heures de travail par mois sur ces tâches. Un ordre de grandeur, pas une promesse de gain.</span>';
+  };
+  calcForm.addEventListener('input', update);
+  calcForm.addEventListener('submit', e => e.preventDefault());
  }
 
  document.documentElement.classList.add('js');
